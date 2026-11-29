@@ -25,7 +25,7 @@ python3 main.py            # writes entry.png to out/
 MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-`main.py` draws the 1024×1024 front page with Pillow (standard library + Pillow, no network at runtime). Two runs produce byte-identical output. The image is 115,073 bytes, under the 1 MiB cap.
+`main.py` draws the 1024×1024 front page with pure Python standard library only (no Pillow, no font files — glyphs are baked in as data), no network at runtime. Two runs produce byte-identical output. The image is 36,406 bytes, under the 1 MiB cap.
 
 ## License
 
